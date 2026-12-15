@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Christmas",
+    "questions": [
+      {
+        "clue": "I deliver gifts without revealing my identity. Even my closest colleagues might not know who I am.",
+        "answer": "Secret Santa"
+      },
+      {
+        "clue": "I have needles but cannot stitch. I get dressed up every December.",
+        "answer": "Christmas Tree"
+      },
+      {
+        "clue": "I have a carrot for a nose, but I cannot eat. A sunny day is my biggest enemy.",
+        "answer": "Snowman"
+      },
+      {
+        "clue": "I wear red and white stripes and have a curved top, but I am not a walking stick.",
+        "answer": "Candy Cane"
+      }
+    ]
+  },
+  {
+    "name": "Corporate Life",
+    "questions": [
+      {
+        "clue": "You can meet me, miss me or extend me, but you cannot shake hands with me.",
+        "answer": "Deadline"
+      },
+      {
+        "clue": "I have an organiser, participants and an agenda, but I am not a party.",
+        "answer": "Meeting"
+      },
+      {
+        "clue": "I travel with every email you send and often carry your name, designation and contact details.",
+        "answer": "Email Signature"
+      },
+      {
+        "clue": "I happen when people from different locations, skills and backgrounds work towards a common goal.",
+        "answer": "Collaboration"
+      },
+      {
+        "clue": "I help you understand what you did well and what you could do better.",
+        "answer": "Feedback"
+      },
+      {
+        "clue": "I appear on your calendar, block your availability and give you time away from work.",
+        "answer": "Out of Office (OOO)"
+      }
+    ]
+  },
+  {
+    "name": "Development & Technology",
+    "questions": [
+      {
+        "clue": "I have branches but no leaves. I help developers keep track of changes without losing their previous work.",
+        "answer": "Git"
+      },
+      {
+        "clue": "I act as a messenger between two applications, carrying requests and bringing back responses.",
+        "answer": "API"
+      },
+      {
+        "clue": "I am not a book, but others read me carefully before your changes are approved.",
+        "answer": "Pull Request (PR)"
+      },
+      {
+        "clue": "I take your code from the development environment and make it available in another environment.",
+        "answer": "Deployment"
+      }
+    ]
+  },
+  {
+    "name": "Scrum & Agile",
+    "questions": [
+      {
+        "clue": "My name suggests running fast, but I usually last a couple of weeks.",
+        "answer": "Sprint"
+      },
+      {
+        "clue": "I happen every day, where people share their progress, plans and blockers.",
+        "answer": "Daily Stand-up"
+      },
+      {
+        "clue": "I encourage the team to look backwards so that they can move forwards better.",
+        "answer": "Retrospective"
+      }
+    ]
+  },
+  {
+    "name": "QA & Automation Testing",
+    "questions": [
+      {
+        "clue": "I contain instructions, conditions and expected results, helping someone verify whether a feature works correctly.",
+        "answer": "Test Case"
+      },
+      {
+        "clue": "Whenever something new is introduced, I make sure the things that worked yesterday still work today.",
+        "answer": "Regression Testing"
+      },
+      {
+        "clue": "I can open a browser, click buttons, fill forms and verify results without someone manually performing every step.",
+        "answer": "Test Automation"
+      }
+    ]
+  }
+]

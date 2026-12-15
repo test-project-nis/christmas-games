@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Office Christmas Games</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#183a30;background:#f5f3eb}body{margin:0}header{background:#143b2f;color:white;padding:2rem 1rem;text-align:center}header p{color:#d5e5d8}main{max-width:750px;margin:2rem auto;padding:0 1rem}.card{background:white;border-radius:16px;padding:1.5rem;box-shadow:0 4px 22px #143b2f14;margin:1rem 0}h1,h2,p{line-height:1.45}.tag{color:#a34030;font-weight:700}.score{display:flex;gap:1rem;flex-wrap:wrap}.score span{background:#eaf1e9;border-radius:8px;padding:.7rem 1rem}button{background:#a5332b;border:0;border-radius:8px;color:white;font-weight:700;padding:.8rem 1.1rem;cursor:pointer;margin:.3rem .3rem .3rem 0}button:hover{background:#82271f}button.secondary{background:#315c4b}button:disabled{opacity:.5;cursor:not-allowed}.muted{color:#64736b}.hidden{display:none}#clue{font-size:1.25rem;font-weight:600}#answer{border-left:4px solid #a5332b;padding:.8rem;background:#fbf2e9}footer{color:#64736b;font-size:.9rem;padding:1rem;text-align:center}
+</style>
+</head>
+<body><header><div>🎄 OFFICE CHRISTMAS GAMES</div><h1>Guess the Word</h1><p>Two teams, five rounds, a little festive competition.</p></header>
+<main><section id="menu" class="card"><h2>Ready to play?</h2><p>Team A and Team B take turns. There are 20 questions, 10 per team. The host reveals each answer and awards one point for a correct guess.</p><button id="start">Start game</button><p class="muted">Game 2 and Game 3 are coming soon.</p><p class="muted">Keep this screen private until each team has guessed.</p></section>
+<section id="play" class="card hidden" aria-live="polite"><div class="score"><span id="scoreA"></span><span id="scoreB"></span></div><p id="round" class="tag"></p><h2 id="turn"></h2><p id="clue"></p><button id="reveal">Reveal answer</button><div id="answer" class="hidden"></div><div id="judge" class="hidden"><p>Did the team answer correctly?</p><button id="correct">Yes, award 1 point</button><button id="incorrect" class="secondary">No point</button></div></section>
+<section id="finished" class="card hidden" aria-live="polite"><h2>🎉 Game complete</h2><p id="result"></p><button id="restart">Play again</button></section>
+</main><footer>20 questions • 2 teams • 1 festive showdown</footer>
+<script src="app.js"></script></body></html>
