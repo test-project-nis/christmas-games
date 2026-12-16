@@ -1,0 +1,562 @@
+[
+  {
+    "number": 1,
+    "title": "OFFICE PERSONALITY",
+    "questions": [
+      {
+        "question": "If your office desk could talk, what would it complain about?",
+        "options": [
+          "Please clean me once a week!",
+          "Stop keeping unnecessary things on me!",
+          "I need a vacation too!"
+        ]
+      },
+      {
+        "question": "Which colleague would survive longest without the internet?",
+        "options": [
+          "The one who knows everything.",
+          "The one who talks to everyone.",
+          "The one who carries a notebook everywhere."
+        ]
+      },
+      {
+        "question": "If you were CEO for one day, what's the first rule you'd change?",
+        "options": [
+          "No meetings before 11 AM.",
+          "Unlimited snacks and coffee.",
+          "Work only four hours a day."
+        ]
+      },
+      {
+        "question": "What's your most-used excuse for being late to a meeting?",
+        "options": [
+          "Network issues.",
+          "One last urgent task.",
+          "Calendar didn't remind me!"
+        ]
+      },
+      {
+        "question": "Which office activity deserves an Olympic medal?",
+        "options": [
+          "Managing multiple meetings.",
+          "Finding an available meeting room.",
+          "Looking busy when nothing is happening."
+        ]
+      },
+      {
+        "question": "If your work life had a movie title, what would it be?",
+        "options": [
+          "Mission Impossible.",
+          "Fast and Furious Deadlines.",
+          "The Never-Ending Story."
+        ]
+      },
+      {
+        "question": "Who in the office would make the best detective?",
+        "options": [
+          "The one who knows everyone's updates.",
+          "The one who notices everything.",
+          "The one who asks too many questions."
+        ]
+      },
+      {
+        "question": "What's one office word you'd happily ban forever?",
+        "options": [
+          "Urgent.",
+          "ASAP.",
+          "Alignment."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "MEETINGS & DEADLINES",
+    "questions": [
+      {
+        "question": "If meetings had background music, what would play when you enter?",
+        "options": [
+          "Mission Impossible.",
+          "Titanic theme.",
+          "Enter the Dragon."
+        ]
+      },
+      {
+        "question": "What's your favourite way to look busy when work is slow?",
+        "options": [
+          "Keep typing randomly.",
+          "Walk around with a laptop.",
+          "Keep switching between screens."
+        ]
+      },
+      {
+        "question": "If you could cancel one type of meeting forever, which one?",
+        "options": [
+          "Status meetings.",
+          "Meetings that could have been emails.",
+          "Meetings without an agenda."
+        ]
+      },
+      {
+        "question": "Which colleague would accidentally become famous on a video call?",
+        "options": [
+          "The one who forgets to mute.",
+          "The one with funny backgrounds.",
+          "The one who joins from unusual places."
+        ]
+      },
+      {
+        "question": "What's the funniest thing you've typed in a work chat by mistake?",
+        "options": [
+          "A message meant for a friend.",
+          "An emoji that shouldn't be there.",
+          "A completely unrelated sentence."
+        ]
+      },
+      {
+        "question": "If deadlines could speak, what would they say to you?",
+        "options": [
+          "I'm coming for you!",
+          "Stop ignoring me!",
+          "We meet again!"
+        ]
+      },
+      {
+        "question": "What is your personal record for saying \"I'll do it today\"?",
+        "options": [
+          "Once.",
+          "Five times.",
+          "I've lost count!"
+        ]
+      },
+      {
+        "question": "If your manager gave you a surprise holiday, what's your first reaction?",
+        "options": [
+          "Book a vacation immediately.",
+          "Sleep for 12 hours.",
+          "Ask if it's really approved!"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "COLLEAGUE SPECIAL",
+    "questions": [
+      {
+        "question": "Who would be the best anchor for an office reality show?",
+        "options": [
+          "The office entertainer.",
+          "The office gossip expert.",
+          "The serious person with unexpected humour."
+        ]
+      },
+      {
+        "question": "Which colleague would win a never-ending talking competition?",
+        "options": [
+          "The storyteller.",
+          "The meeting speaker.",
+          "The one who always has an explanation."
+        ]
+      },
+      {
+        "question": "Who would most likely forget why they entered a meeting?",
+        "options": [
+          "The multitasker.",
+          "The last-minute joiner.",
+          "The one thinking about lunch."
+        ]
+      },
+      {
+        "question": "If you had to exchange jobs with one colleague for a day, who would it be?",
+        "options": [
+          "The manager.",
+          "The automation expert.",
+          "The person with the least meetings."
+        ]
+      },
+      {
+        "question": "Who would make the best office DJ?",
+        "options": [
+          "The music lover.",
+          "The person with the best playlist.",
+          "The one who sings during breaks."
+        ]
+      },
+      {
+        "question": "Which colleague would turn a five-minute break into a 30-minute discussion?",
+        "options": [
+          "The storyteller.",
+          "The news reporter.",
+          "The one who says \"one last thing\"."
+        ]
+      },
+      {
+        "question": "Who would be the first person to spot free food in the office?",
+        "options": [
+          "The foodie.",
+          "The person near the cafeteria.",
+          "The one who knows all office announcements."
+        ]
+      },
+      {
+        "question": "If the office had a comedy award, what would your category be?",
+        "options": [
+          "Best facial expressions.",
+          "Best one-liners.",
+          "Accidental comedian."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "WORK FROM HOME EDITION",
+    "questions": [
+      {
+        "question": "What's the funniest thing that could happen if your camera accidentally turned on?",
+        "options": [
+          "You're still in your nightwear.",
+          "Someone is eating behind you.",
+          "Your family starts talking to the team."
+        ]
+      },
+      {
+        "question": "If your Wi-Fi could give you a performance review, what would it say?",
+        "options": [
+          "Needs improvement.",
+          "Excellent at disappearing.",
+          "Works only when it feels like it."
+        ]
+      },
+      {
+        "question": "What's your favourite excuse when someone asks, \"Can you hear me?\"",
+        "options": [
+          "You're breaking up.",
+          "I think there's a network issue.",
+          "Sorry, I was on mute!"
+        ]
+      },
+      {
+        "question": "If your pet or family member joined a meeting, what role would they take?",
+        "options": [
+          "Project manager.",
+          "Meeting interrupter.",
+          "Chief entertainment officer."
+        ]
+      },
+      {
+        "question": "What's the most unusual place you've attended a work call from?",
+        "options": [
+          "Kitchen.",
+          "Bedroom.",
+          "While travelling."
+        ]
+      },
+      {
+        "question": "If you could work from anywhere tomorrow, where would you go?",
+        "options": [
+          "Beach.",
+          "Mountain resort.",
+          "Five-star hotel."
+        ]
+      },
+      {
+        "question": "What's your most-used sentence during online meetings?",
+        "options": [
+          "Am I audible?",
+          "Sorry, I was on mute.",
+          "Can you share your screen?"
+        ]
+      },
+      {
+        "question": "If your laptop had a personality, how would you describe it?",
+        "options": [
+          "Moody and unpredictable.",
+          "Hardworking but tired.",
+          "Always asking for updates."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "FOOD & FUN",
+    "questions": [
+      {
+        "question": "Which colleague would you trust to organise the best office lunch?",
+        "options": [
+          "The foodie.",
+          "The bargain hunter.",
+          "The one who knows all restaurants."
+        ]
+      },
+      {
+        "question": "If the office cafeteria had a VIP membership, who would deserve it?",
+        "options": [
+          "The regular customer.",
+          "The person who visits every break.",
+          "The one who knows the menu by heart."
+        ]
+      },
+      {
+        "question": "What food could make you forget about your pending work?",
+        "options": [
+          "Pizza.",
+          "Biryani.",
+          "Ice cream."
+        ]
+      },
+      {
+        "question": "Who would be the first to discover a free food counter?",
+        "options": [
+          "The office explorer.",
+          "The foodie.",
+          "The one monitoring announcements."
+        ]
+      },
+      {
+        "question": "If you could introduce one compulsory snack break, what would you serve?",
+        "options": [
+          "Samosas and chai.",
+          "Pizza and coffee.",
+          "Cakes and ice cream."
+        ]
+      },
+      {
+        "question": "Which colleague would win a food-eating competition?",
+        "options": [
+          "The silent eater.",
+          "The enthusiastic foodie.",
+          "The one who says they're not hungry but eats everything."
+        ]
+      },
+      {
+        "question": "If your lunchbox had a LinkedIn profile, what would its headline be?",
+        "options": [
+          "Fueling productivity since morning.",
+          "Bringing happiness one bite at a time.",
+          "Available for networking over lunch."
+        ]
+      },
+      {
+        "question": "What's your biggest distraction: food, phone or office gossip?",
+        "options": [
+          "Food.",
+          "Phone.",
+          "Office gossip."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "IMAGINATION ROUND",
+    "questions": [
+      {
+        "question": "If your manager became your intern for a day, what would you teach them first?",
+        "options": [
+          "How to survive Monday.",
+          "How to manage meetings.",
+          "How to approve leave requests!"
+        ]
+      },
+      {
+        "question": "If your office had a secret talent show, what would your talent be?",
+        "options": [
+          "Singing.",
+          "Dancing.",
+          "Mimicking colleagues."
+        ]
+      },
+      {
+        "question": "If you could give your team a superhero name, what would it be?",
+        "options": [
+          "The Deadline Warriors.",
+          "The Bug Busters.",
+          "The Meeting Avengers."
+        ]
+      },
+      {
+        "question": "If your keyboard could reveal one secret about you, what would it reveal?",
+        "options": [
+          "How often you search for holidays.",
+          "How many times you type \"LOL\".",
+          "How frequently you check the time."
+        ]
+      },
+      {
+        "question": "If you had to communicate only using emojis for a day, which emoji would represent you?",
+        "options": [
+          "😂",
+          "😎",
+          "🤯"
+        ]
+      },
+      {
+        "question": "If your team went on a road trip, who would be the navigator?",
+        "options": [
+          "The planner.",
+          "The Google Maps expert.",
+          "The one who gets lost everywhere."
+        ]
+      },
+      {
+        "question": "If you could introduce a new festival at work, what would you celebrate?",
+        "options": [
+          "No Meeting Day.",
+          "Work From Anywhere Day.",
+          "Free Food Day."
+        ]
+      },
+      {
+        "question": "If your office had a mascot, what animal would represent your team?",
+        "options": [
+          "Lion – Always leading.",
+          "Monkey – Always energetic.",
+          "Owl – Always working late!"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "UNEXPECTED OFFICE MOMENTS",
+    "questions": [
+      {
+        "question": "What's the most unexpected thing you've learned from a colleague?",
+        "options": [
+          "A hidden cooking talent.",
+          "A surprising hobby.",
+          "A completely unexpected life skill."
+        ]
+      },
+      {
+        "question": "If you accidentally sent a funny meme to your manager, what would you do?",
+        "options": [
+          "Delete it immediately.",
+          "Pretend it was intentional.",
+          "Turn off the phone and disappear!"
+        ]
+      },
+      {
+        "question": "What's one thing you always say but rarely actually do?",
+        "options": [
+          "I'll start exercising tomorrow.",
+          "I'll finish everything today.",
+          "I'll sleep early tonight."
+        ]
+      },
+      {
+        "question": "If your office chair could take a vacation, where would it go?",
+        "options": [
+          "Beach resort.",
+          "Spa.",
+          "Somewhere without meetings!"
+        ]
+      },
+      {
+        "question": "Which office task would you happily outsource to a robot?",
+        "options": [
+          "Writing meeting minutes.",
+          "Preparing reports.",
+          "Attending meetings on my behalf."
+        ]
+      },
+      {
+        "question": "If you had to give your team a collective nickname, what would it be?",
+        "options": [
+          "The Survivors.",
+          "The Dream Team.",
+          "The Deadline Fighters."
+        ]
+      },
+      {
+        "question": "What would your colleagues be most surprised to discover about your hidden talent?",
+        "options": [
+          "I can sing beautifully.",
+          "I can dance really well.",
+          "I can cook like a chef."
+        ]
+      },
+      {
+        "question": "If you could add one extra hour to your lunch break, how would you spend it?",
+        "options": [
+          "Take a power nap.",
+          "Go shopping.",
+          "Enjoy a long lunch with colleagues."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "GRAND FINALE",
+    "questions": [
+      {
+        "question": "If you became the office Santa, what gift would you give everyone?",
+        "options": [
+          "One month of paid holidays.",
+          "A salary hike.",
+          "Permanent work-from-home!"
+        ]
+      },
+      {
+        "question": "Who would be the best person to organise an office surprise party?",
+        "options": [
+          "The planner.",
+          "The secret keeper.",
+          "The one who can't keep a secret!"
+        ]
+      },
+      {
+        "question": "If your team had a WhatsApp group without work discussions, what would it be called?",
+        "options": [
+          "Beyond Office Hours.",
+          "No Work, Only Fun.",
+          "The Gossip Department."
+        ]
+      },
+      {
+        "question": "What's one office rule that nobody follows perfectly?",
+        "options": [
+          "No personal phone usage.",
+          "Always be on time.",
+          "Keep meetings short."
+        ]
+      },
+      {
+        "question": "If you could give your workday a restart button, when would you press it?",
+        "options": [
+          "Monday morning.",
+          "After the first meeting.",
+          "Right after opening emails."
+        ]
+      },
+      {
+        "question": "Which colleague would make the best motivational speaker?",
+        "options": [
+          "The always-positive person.",
+          "The person with inspiring stories.",
+          "The one who motivates everyone before deadlines."
+        ]
+      },
+      {
+        "question": "If you had to describe your team using three movie titles, what would they be?",
+        "options": [
+          "Mission Impossible, Happy Days, 3 Idiots.",
+          "Fast and Furious, Jolly LLB, Golmaal.",
+          "Zindagi Na Milegi Dobara, Dangal, Hera Pheri."
+        ]
+      },
+      {
+        "question": "What's one thing about your office that makes you smile every day?",
+        "options": [
+          "My colleagues.",
+          "The coffee and snacks.",
+          "The thought of going home!"
+        ]
+      }
+    ]
+  }
+]
